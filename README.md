@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # NovaPlayer
@@ -101,15 +100,10 @@ Official release builds are published on the GitHub Releases page:
 
 ## Screenshot Gallery
 
-> Screenshots from a physical device or emulator will be added here.
-
-| Home & Library | Video Player & Controls |
-| :---: | :---: |
-| *Coming Soon* | *Coming Soon* |
-
-| Watch Page & Up Next | Themes & Customization |
-| :---: | :---: |
-| *Coming Soon* | *Coming Soon* |
+| | | | |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/1798275786057.jpg" alt="NovaPlayer Screenshot 1" width="220" /> | <img src="screenshots/1798275938654.jpg" alt="NovaPlayer Screenshot 2" width="220" /> | <img src="screenshots/1798275949009.jpg" alt="NovaPlayer Screenshot 3" width="220" /> | <img src="screenshots/1798275960072.jpg" alt="NovaPlayer Screenshot 4" width="220" /> |
+| <img src="screenshots/1798276283740.jpg" alt="NovaPlayer Screenshot 5" width="220" /> | <img src="screenshots/1798276393080.jpg" alt="NovaPlayer Screenshot 6" width="220" /> | <img src="screenshots/1798276473939.jpg" alt="NovaPlayer Screenshot 7" width="220" /> | <img src="screenshots/1798276760995.jpg" alt="NovaPlayer Screenshot 8" width="220" /> |
 
 ---
 
@@ -141,7 +135,7 @@ When reporting a bug, please include:
 - Physical device validation across diverse Android screen sizes, tablets, and Android TV/external displays
 - Additional playback performance optimizations and startup tuning
 - Expanded visual polish and accessibility refinements
-- Screenshot gallery and release notes updates alongside tagged releases
+- Release notes updates alongside tagged releases
 
 ---
 
